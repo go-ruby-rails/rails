@@ -44,6 +44,8 @@ github.com/go-ruby-activestorage/activestorage v0.0.0-20260717061712-16cc7b480ff
 github.com/go-ruby-activestorage/activestorage v0.0.0-20260717061712-16cc7b480fff/go.mod h1:+aVqjlgBiR8H5b1t7tPht4OVAAYCxa/KPQAbv7WzC/M=
 github.com/go-ruby-activestorage/activestorage v0.0.0-20260916090555-d36e120608b9 h1:+EbAyk1GQYnc6EsRC/H/fn++n28BFLaSXFmwiOYe1NI=
 github.com/go-ruby-activestorage/activestorage v0.0.0-20260916090555-d36e120608b9/go.mod h1:+aVqjlgBiR8H5b1t7tPht4OVAAYCxa/KPQAbv7WzC/M=
+github.com/go-ruby-activestorage/activestorage v0.0.0-20261210191629-b89cf6bf2679 h1:cGJ87l4iOP43RIaUFHJHnXx4tENsnR3FoYp49L4C5yY=
+github.com/go-ruby-activestorage/activestorage v0.0.0-20261210191629-b89cf6bf2679/go.mod h1:mZ4Rh9NDlzDPbkywODkDSOOh+Q81lXecxZjkPcrpSRg=
 github.com/go-ruby-activesupport/activesupport v0.0.0-20260706103309-88c190fc0983 h1:PPQrmolQwLSsVpDyirNZjB6iPMtCeB/4aoGzuYUZ5cM=
 github.com/go-ruby-activesupport/activesupport v0.0.0-20260706103309-88c190fc0983/go.mod h1:ykSisArfgmpZFoV0y0irolshuOdSPyALFz/wWCJiaEE=
 github.com/go-ruby-activesupport/activesupport v0.0.0-20260820071506-344413ecaa5f h1:dUPhMtIOtGvwnXLsgBZH3t/XsI7xANhtFg0knSp+mDw=
